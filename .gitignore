@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+*.log
+.env*
+.DS_Store
+/logo.png.png
+/uts.png.png
+/school photo.jpg

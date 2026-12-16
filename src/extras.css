@@ -1,0 +1,378 @@
+.art,
+.hero {
+  background: linear-gradient(155deg, #00227b, #0a2e8a);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.atrium {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 64%;
+  object-fit: cover;
+  z-index: -1;
+  mask-image: linear-gradient(transparent, #000 24%);
+}
+.art h1 {
+  margin-top: 6vh;
+}
+.hero .atrium {
+  width: 67%;
+  height: 100%;
+  object-position: center 48%;
+  mask-image: linear-gradient(90deg, transparent, #000 72%);
+}
+.hero small {
+  text-transform: uppercase;
+}
+.pulse {
+  font-size: 13px;
+  gap: 10px;
+}
+.pulse b {
+  font-variant-numeric: tabular-nums;
+  color: #1d4ed8;
+}
+.pulse em {
+  border: 1px solid #dbeafe;
+}
+.matric {
+  gap: 14px;
+  min-width: 0;
+  width: 100%;
+  max-width: 510px;
+  justify-self: center;
+}
+.tilt {
+  perspective: 950px;
+}
+.plastic {
+  display: grid;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--y, 0deg))
+    rotateY(calc(var(--x, 0deg) + var(--flip, 0deg)));
+  transition: transform 0.4s ease-out;
+}
+.flipped {
+  --flip: 180deg;
+}
+.face {
+  grid-area: 1/1;
+  backface-visibility: hidden;
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+  padding: 21px;
+  color: white;
+  background:
+    repeating-radial-gradient(
+      ellipse at 110% 110%,
+      transparent 0 10px,
+      #ffffff16 11px 12px
+    ),
+    linear-gradient(125deg, #0f294a, #1d4ed8);
+  border-radius: 18px;
+  box-shadow: 0 8px 20px #0f294a18;
+  font-size: 13px;
+}
+.face img {
+  width: 42px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: white;
+  border-radius: 100%;
+}
+.face span {
+  background: #eff6ff;
+  color: #00227b;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-weight: 750;
+  font-size: 12px;
+}
+.face .between {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.reverse {
+  transform: rotateY(180deg);
+  background: #0f294a;
+}
+.reverse svg {
+  width: 100%;
+  height: 68px;
+  background: white;
+}
+.profileLayout,
+.mapLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 25px;
+  align-items: start;
+}
+.mapLayout {
+  grid-template-columns: minmax(0, 1.7fr) minmax(275px, 1fr);
+}
+.plan {
+  position: relative;
+  aspect-ratio: 1.25;
+  background:
+    linear-gradient(#dbeafe 1px, transparent 1px),
+    linear-gradient(90deg, #dbeafe 1px, transparent 1px), #eff6ff;
+  background-size: 22px 22px;
+  min-height: 320px;
+  border-radius: 16px;
+  border: 1px solid #bfdbfe;
+}
+.plan svg:not(button svg),
+.graph > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.plan button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: white;
+  white-space: nowrap;
+  border: 1px solid #93c5fd;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px #0f294a20;
+}
+.plan button[aria-pressed="true"],
+.slots button[aria-pressed="true"] {
+  background: var(--blue);
+  color: white;
+}
+.academic {
+  width: fit-content;
+  background: white;
+}
+.graph {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7%;
+  align-items: start;
+}
+.graph > div {
+  display: grid;
+  gap: 14px;
+  position: relative;
+}
+.graph button {
+  flex-direction: column;
+  align-items: start;
+  text-align: left;
+  gap: 3px;
+  background: white;
+  border: 2px solid #93c5fd;
+  padding: 13px;
+  border-radius: 11px;
+  font-size: 13px;
+}
+.graph .Current {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: white;
+}
+.graph .Completed {
+  background: #0f294a;
+  border-color: #0f294a;
+  color: white;
+}
+.graph small {
+  color: inherit;
+  font-size: 11px;
+}
+.graph button[aria-pressed="true"],
+.graph .related {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+.graph button[aria-pressed="true"] {
+  outline-color: #1d4ed8;
+}
+.routeInfo {
+  padding: 16px;
+  background: #eff6ff;
+  border-radius: 12px;
+}
+.slots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+}
+.slots button {
+  padding: 9px 0;
+  background: #eff6ff;
+  border-radius: 7px;
+}
+.slots button:disabled {
+  text-decoration: line-through;
+  color: #536680;
+  background: white;
+}
+.reservation {
+  display: block;
+  margin-top: 10px;
+}
+.qr {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  text-align: center;
+}
+.qr > svg {
+  width: min(70%, 175px);
+  height: auto;
+}
+.ring {
+  display: grid;
+  place-items: center;
+  width: 59px;
+  height: 59px;
+  position: relative;
+  flex: none;
+  font-size: 12px;
+  font-weight: 800;
+}
+.ring svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  fill: none;
+  stroke: #dbeafe;
+  stroke-width: 4;
+}
+.ring circle + circle {
+  stroke: #1d4ed8;
+  stroke-linecap: round;
+}
+.guard {
+  font-size: 13px;
+  font-weight: 650;
+}
+.guard small {
+  display: block;
+}
+.courseRow {
+  flex-wrap: wrap;
+}
+.courseRow > .grow {
+  min-width: min(200px, 100%);
+}
+dialog .stack {
+  gap: 14px;
+}
+dialog h2 {
+  padding-right: 30px;
+}
+@media (max-width: 1100px) {
+  .matric {
+    margin: auto;
+  }
+  .profileLayout,
+  .mapLayout {
+    grid-template-columns: 1fr;
+  }
+  .plan {
+    max-width: 680px;
+    width: 100%;
+    margin: auto;
+  }
+}
+@media (max-width: 900px) {
+  nav button:nth-child(5) span:not(.short) {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .graph {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .graph > svg {
+    display: none;
+  }
+  .graph > div + div:before {
+    content: "↓";
+    position: absolute;
+    top: -40px;
+    font-size: 24px;
+    color: #1d4ed8;
+  }
+  .routeInfo {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    font-size: 12px;
+  }
+  .pulse > .flex {
+    order: 3;
+    width: 100%;
+    font-size: 12px;
+  }
+  .plan button {
+    flex-direction: column;
+    font-size: 11px;
+    padding: 6px;
+    gap: 3px;
+    min-width: 78px;
+  }
+  .hero .atrium {
+    mask-image: linear-gradient(90deg, transparent, #0006 65%, #000a);
+  }
+}
+@media (max-width: 420px) {
+  nav button {
+    font-size: 10px;
+  }
+  .matric button {
+    font-size: 12px;
+    padding: 10px 6px;
+  }
+  .matric > .between {
+    gap: 3px;
+  }
+  .face {
+    padding: 17px;
+  }
+  dialog > .stack {
+    padding: 20px;
+  }
+  .pulse em {
+    font-size: 10px;
+  }
+  .slots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .plastic {
+    transition: none;
+    transform: rotateY(var(--flip, 0deg));
+  }
+}
+
+@media (max-width: 720px) {
+  .plan {
+    aspect-ratio: auto;
+    height: clamp(310px, 74vw, 510px);
+  }
+  .mapLayout,
+  .profileLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
