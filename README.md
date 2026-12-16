@@ -2,6 +2,8 @@
 
 Responsive student portal concept based on the original student screens. Built with React, Vite, Lucide and locally bundled Plus Jakarta Sans.
 
+![Sign in](docs/login.png)
+
 ## Run locally
 
 Use Node 24 or newer and npm. Run `npm ci`, then `npm run dev`. Open the localhost address printed by Vite.
@@ -11,6 +13,7 @@ Choose **Login as Demo Student** or sign in with **BCS0001** and **DemoOnly2027*
 This is an independent portfolio prototype, not an official UTS service. Demo profile and contact details are fictional. The original screenshots and git history are not included. Use fictional information only. Browser storage holds demo records, uploaded photos and password digests. Anyone with local access can change these records. Clear site data to reset the demo. There is no university connection, secure authentication service, email delivery or live enrolment. New accounts use the same sample academic history. The supplied UTS seal is unchanged. The supplied atrium photograph is processed locally with Sobel contours, hatching and a stepped blue tonal palette. Check brand permissions before public use.
 
 ## Explore
+![Dashboard](docs/home.png)
 
 - Open the weekly timetable and select a class for its lecturer and room. The daily view and live class status use Malaysia time. A sample teaching week repeats across dates.
 - Open Courses and choose Register courses. Mobile Computing conflicts with Database Systems. Add Human–Computer Interaction, review and confirm. The schedule and printable slip now include the new class.
@@ -25,6 +28,10 @@ Yin · BCS0001 · Bachelor of Computer Science (Hons) · Year 2, Semester 2 · U
 - Simulate one check-in per course per Malaysia calendar day. It adds one attendance and one held session. Safe Classes Remaining counts consecutive absences that would still leave at least 80% attendance. The threshold is a prototype assumption from the brief.
 - Open a class and choose View on Map. The blueprint, routes, occupancy, schedule and prerequisites are illustrative. Week 1 starts on 5 October 2026 and a 14-week demo term repeats.
 - Reserve or cancel an hourly library room or pod from Home or Campus Map. Attendance, reservations and profiles persist locally under the oculus-recruiter:v1 namespace. Sample data is bundled into the public build.
+
+![Campus map](docs/map.png)
+
+![Degree roadmap](docs/roadmap.png)
 
 ## Verify and deploy
 
